@@ -1,6 +1,3 @@
-Certainly! Here’s a draft for a new wiki page for your repository, based on the structure and content from https://www.eezbotfun.com/enth/wiki/8-key-macro-pad-user-manual. This version adapts the user manual content for a GitHub Wiki, using Markdown formatting and focusing on clarity for users of the 8-key macropad. You can further tailor details as needed.
-
-````markdown name=8-Key-Macropad-User-Manual.md
 # 8-Key Macropad User Manual
 
 Welcome to the user manual for the **8-Key Macropad with 3.5 Inch LCD Screen**. This guide will help you set up, use, and troubleshoot your device efficiently.
@@ -127,9 +124,6 @@ Refer to the script documentation for more details.
 
 - [GitHub Issues](https://github.com/eezbotfun/8-key-macropad/issues) for bug reports or feature requests.
 - [Discussions](https://github.com/eezbotfun/8-key-macropad/discussions) for community help.
-- For hardware issues, contact [support@eezbotfun.com](mailto:support@eezbotfun.com)
-
----
 
 *Thank you for choosing the 8-Key Macropad. Happy automating!*
 ````
