@@ -126,6 +126,4 @@ Refer to the script documentation for more details.
 - [Discussions](https://github.com/eezbotfun/8-key-macropad/discussions) for community help.
 
 *Thank you for choosing the 8-Key Macropad. Happy automating!*
-````
 
-Let me know if you’d like to further customize this or have a specific section from the original manual you’d like adapted verbatim.
