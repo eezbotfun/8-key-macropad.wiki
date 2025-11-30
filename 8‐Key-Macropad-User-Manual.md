@@ -1,4 +1,3 @@
-# 8-Key Macropad User Manual
 
 Welcome to the user manual for the **8-Key Macropad with 3.5 Inch LCD Screen**. This guide will help you set up, use, and troubleshoot your device efficiently.
 
